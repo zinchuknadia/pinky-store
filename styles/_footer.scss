@@ -1,0 +1,17 @@
+$footer-text-color: white;
+$footer-bg-color: #333;
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  margin-top: 50px;
+  background-color: $footer-bg-color;
+  color: $footer-text-color;
+
+  @media (max-width: 768px) {
+      flex-direction: column;
+      gap: 10px;
+      text-align: center;
+    }
+}

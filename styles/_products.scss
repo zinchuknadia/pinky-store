@@ -1,0 +1,57 @@
+@use 'variables';
+@use 'placeholders';
+
+.products {
+  &__title {
+    margin-bottom: 30px;
+    text-align: center;
+  }
+
+  &__list {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+
+    @media (max-width: 768px) {
+        flex-direction: column;
+        align-items: center;
+    }
+  }
+}
+
+.card {
+  width: 300px;
+  padding: 15px;
+  background-color: white;
+  border: 1px solid variables.$border-color;
+
+  &__image {
+    @extend %full-cover-thumb;
+    margin-bottom: 15px;
+  }
+
+  &__title {
+    margin-bottom: 10px;
+  }
+
+  &__description {
+    margin-bottom: 15px;
+  }
+
+  &__price {
+    margin-bottom: 15px;
+    font-weight: bold;
+  }
+
+  &__button {
+    padding: 10px 15px;
+    border: none;
+    background-color: variables.$button-bg-color;
+    color: variables.$button-text-color;
+    cursor: pointer;
+
+    &:hover {
+      background-color: variables.$button-hover-bg-color;
+    }
+  }
+}
